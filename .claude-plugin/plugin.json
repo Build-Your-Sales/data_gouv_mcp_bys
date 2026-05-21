@@ -1,0 +1,8 @@
+{
+  "name": "data-gouv-bys",
+  "description": "BYS targeting toolkit on top of the data.gouv MCP — ICP discovery, TAM/SAM/SOM market sizing, CAB-P, 10 ciblages, handoff to the BYS outbound engine.",
+  "author": {
+    "name": "BuildYourSales",
+    "url": "https://buildyoursales.tech"
+  }
+}

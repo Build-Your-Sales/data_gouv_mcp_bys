@@ -1,0 +1,29 @@
+# Secrets
+.env.local
+.env
+
+# Client data (private)
+clients/
+
+# Claude local settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
+
+# Firecrawl cache
+.firecrawl/
+
+# Python (in case helpers are added later)
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node (in case helpers are added later)
+node_modules/
+
+# IDE
+.vscode/
+.idea/

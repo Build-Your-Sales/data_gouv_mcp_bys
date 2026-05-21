@@ -1,0 +1,52 @@
+# C01 — Funding / VP Sales / France
+
+- Date: 2026-05-21
+- Tier: 1
+- Persona: VP Sales, Head of Sales, CRO
+- Seniority: ATL (VP / C-Level)
+- Industry (NAF): 62.01Z (programmation), 62.02A (conseil SI), 58.29C (édition logiciels applicatifs)
+- Section NAF: J — Information et communication
+- Size: 50-249 salariés (tranches 21, 22, 31)
+- Category: PME, ETI
+- Geo: France entière
+- Language: Français
+- Signal: Levée de fonds < 3 mois (signal externe — Crunchbase / Maddyness / La French Tech)
+- Pain (from CAB-P): "Scaler l'outbound sans recruter de SDR"
+- Angle: Post-funding, besoin de pipeline rapide sans grossir l'équipe
+- Hook type: Lite (T1 mais volume max 50)
+
+## API filters (data.gouv)
+
+```
+activite_principale=62.01Z,62.02A,58.29C
+tranche_effectif_salarie=21,22,31
+categorie_entreprise=PME,ETI
+etat_administratif=A
+ca_min=1000000
+```
+
+## Estimated TAM (data.gouv snapshot 2026-05-21)
+`345 entreprises` matching the filters.
+
+## After signal filtering (Crunchbase / Maddyness, levées < 3 mois)
+`~52 entreprises` shortlisted → fits T1 target (max 50).
+
+## Look-alike base
+Médiane des 5 meilleurs clients existants (extraite de discovery.md) :
+- NAF : 62.01Z (3/5), 58.29C (2/5)
+- Tranche effectif : 21-22 (4/5)
+- CA : 3-15 M€
+
+## Pain → Message angle
+"Vous venez de lever — votre comex va vous demander un pipeline doublé en 6 mois. Notre setup outbound permet de générer X RDV/mois sans recruter de SDR. On regarde ?"
+
+## Banned words
+- synergie
+- disruption
+- leverage
+- solution
+
+## Custom rules
+- Référence directe à la levée (montant + date + source)
+- Pas de mention des concurrents génériques outbound (Lalaleads, Akimbo) — mais OK pour Pharow, Cognism
+- Tutoiement OK si l'expéditeur l'a validé
