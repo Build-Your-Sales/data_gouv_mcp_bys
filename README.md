@@ -40,6 +40,7 @@ Le routeur te guide ensuite vers `setup → ciblage → market-size → handoff-
 | 3 | `ciblage` | Discovery → CAB-P → 10 ciblages (méthode BYS) |
 | 4 | `market-size` | TAM/SAM/SOM via API Recherche d'entreprises |
 | 5 | `handoff-outbound` | Exporte les briefs + leads vers le repo outbound engine |
+| 6 | `datagouv-apis` | Référence bas-niveau Main / Metrics / Tabular / Dataservices APIs — *vendorée depuis le [skill officiel data.gouv](https://github.com/datagouv/datagouv-skill) (MIT)* |
 
 ---
 
@@ -216,11 +217,23 @@ L'API Sirene INSEE (`portail-api.insee.fr`) nécessite un token, a des quotas se
 
 ---
 
+## Crédits
+
+La skill `datagouv-apis` est **vendorée** depuis le repo officiel [datagouv/datagouv-skill](https://github.com/datagouv/datagouv-skill) — licence MIT, mainteneurs : équipe data.gouv.fr / DINUM. La copie est dans `skills/datagouv-apis/` avec sa LICENSE upstream. Mise à jour : 2026-05-21.
+
+Pour mettre à jour cette skill quand l'upstream change :
+```bash
+curl -sL https://raw.githubusercontent.com/datagouv/datagouv-skill/main/SKILL.md \
+  -o skills/datagouv-apis/SKILL.md
+# puis ré-appliquer le commentaire d'attribution en haut
+```
+
 ## Liens
 
 - Repo : [github.com/Build-Your-Sales/data_gouv_mcp_bys](https://github.com/Build-Your-Sales/data_gouv_mcp_bys)
 - Outbound engine : [github.com/Build-Your-Sales/copy_bys_claude_outbound_engine](https://github.com/Build-Your-Sales/copy_bys_claude_outbound_engine)
 - MCP officiel data.gouv : [github.com/datagouv/datagouv-mcp](https://github.com/datagouv/datagouv-mcp)
+- **Skill officielle data.gouv (vendorée ici)** : [github.com/datagouv/datagouv-skill](https://github.com/datagouv/datagouv-skill)
 - API Recherche d'entreprises : [recherche-entreprises.api.gouv.fr/docs](https://recherche-entreprises.api.gouv.fr/docs/)
 
 ---

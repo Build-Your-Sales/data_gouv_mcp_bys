@@ -23,12 +23,14 @@ The official data.gouv MCP exposes the **catalogue** (datasets, resources, metri
 
 ## Skill routing
 
-Five skills, intended to flow in this order:
+Six skills, intended to flow in this order for the BYS path:
 
 ```
 data-gouv-bys (router)
    ↓
 setup → ciblage → market-size → handoff-outbound
+                       ↑
+                 datagouv-apis  (lower-level, vendored from datagouv/datagouv-skill)
 ```
 
 - `/data-gouv-bys:data-gouv-bys` — entry point, explains the toolkit, routes to the right skill
@@ -36,6 +38,7 @@ setup → ciblage → market-size → handoff-outbound
 - `/data-gouv-bys:ciblage` — Discovery → CAB-P → 10 ciblages (BYS methodology)
 - `/data-gouv-bys:market-size` — TAM/SAM/SOM via NAF × région × tranche d'effectif
 - `/data-gouv-bys:handoff-outbound` — export the brief + leads + push to the outbound engine repo
+- `/data-gouv-bys:datagouv-apis` — low-level reference for Main / Metrics / Tabular / Dataservices APIs (vendored from the official MIT-licensed [datagouv/datagouv-skill](https://github.com/datagouv/datagouv-skill)). Use for non-targeting data.gouv work, or when another skill routes you here.
 
 ## Output layout
 

@@ -24,6 +24,7 @@ Wraps the [data.gouv MCP](https://mcp.data.gouv.fr/mcp) and the [API Recherche d
 | `/data-gouv-bys:ciblage` | After setup, to run Discovery → CAB-P → 10 ciblages |
 | `/data-gouv-bys:market-size` | Anytime, to compute TAM/SAM/SOM for an ICP |
 | `/data-gouv-bys:handoff-outbound` | After ciblage, to push to the outbound engine |
+| `/data-gouv-bys:datagouv-apis` | Low-level reference for the data.gouv Main / Metrics / Tabular APIs (vendored from the official [datagouv/datagouv-skill](https://github.com/datagouv/datagouv-skill)). Use when exploring datasets outside the BYS targeting flow (real estate, FINESS health, RGE, mobility...) or when other skills point you here. |
 
 ## Routing logic
 
@@ -40,7 +41,7 @@ Then:
 - **Choice 1 (new client)** → check if a `client.yaml` already exists in `clients/`. If not, run `/data-gouv-bys:setup`. If yes, ask which one and go to ciblage.
 - **Choice 2 (market sizing only)** → skip setup, ask for the NAF code or sector + département + tranche d'effectif, then run `/data-gouv-bys:market-size` inline.
 - **Choice 3 (existing client)** → list folders in `clients/`, ask which one, then route based on what's missing (no `cab-p.md` → ciblage; has all `campaigns/` → handoff).
-- **Choice 4 (explore)** → show the catalogue of relevant datasets (`API Sirene`, `API Recherche d'entreprises`, `Demarches Simplifiees`) via the MCP `search_dataservices` tool, then ask what they want to investigate.
+- **Choice 4 (explore)** → load `/data-gouv-bys:datagouv-apis` for the low-level API reference, then show the catalogue of relevant datasets (`API Sirene`, `API Recherche d'entreprises`, `Démarches Simplifiées`) via the MCP `search_dataservices` tool, then ask what they want to investigate.
 
 ## Default capabilities to surface
 
